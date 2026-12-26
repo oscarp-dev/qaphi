@@ -11,7 +11,7 @@ const INCLUDES = [
   { title: 'Uso de la marca QAPHI', description: 'Abre bajo nuestro nombre, imagen y estilo.' },
   { title: 'Recetas y fichas técnicas', description: 'Cada bebida y cada plato, tal y como los servimos.' },
   { title: 'Manuales y procedimientos', description: 'Cómo trabajamos día a día, paso a paso.' },
-  { title: 'Proveedores seleccionados', description: 'Los mismos con los que trabajamos nosotros.' },
+  { title: 'Proveedores homologados', description: 'Los mismos con los que trabajamos nosotros.' },
   { title: 'Formación profesional', description: 'Para ti y tu equipo, desde el primer café.' },
   { title: 'Asesoramiento inicial', description: 'Te acompañamos en la puesta en marcha.' },
 ]
@@ -20,7 +20,7 @@ export function PartnerPage() {
   useSeo({
     title: 'Qaphi Partner — Abre tu propia cafetería con nuestra marca',
     description:
-      'Accede al modelo de cafetería Qaphi: marca, recetas, procedimientos, proveedores y formación. Sin royalties mensuales ni porcentajes sobre tu facturación.',
+      'Accede al modelo de cafetería Qaphi: marca, recetas, procedimientos, proveedores y formación. Sin royalties el primer año y con condiciones claras desde el principio.',
     path: '/partner',
   })
 
@@ -86,17 +86,19 @@ export function PartnerPage() {
           <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-accent/30 blur-3xl" aria-hidden />
           <div className="pointer-events-none absolute -bottom-28 -left-20 h-64 w-64 rounded-full bg-accent/20 blur-3xl" aria-hidden />
           <p className="relative m-0 font-serif font-medium text-[clamp(30px,5vw,56px)] uppercase leading-[1.05] tracking-[.02em]">
-            Sin royalties mensuales
+            Sin royalties el primer año
           </p>
           <p className="relative m-0 mt-3 font-serif text-[clamp(20px,2.6vw,28px)] italic text-cream/75">
-            Sin porcentajes sobre tu facturación.
+            Condiciones claras desde el principio.
           </p>
         </Reveal>
       </section>
 
       <Reveal className="mt-16 flex flex-col items-center gap-8 px-[6vw] text-center md:mt-24">
         <p className="m-0 font-script text-[clamp(34px,5vw,56px)] leading-tight text-ink">
-          Tu negocio. Nuestra experiencia.
+          Mi negocio. Nuestra experiencia.
+          <br />
+          Tu gran experiencia de negocio.
         </p>
         <span className="h-px w-16 bg-accent" aria-hidden />
         <div className="flex flex-col items-center gap-3">

@@ -18,7 +18,7 @@ export function PartnerTeaser() {
               loading="lazy"
             />
             <span className="absolute top-5 left-5 rounded-full bg-cream/90 px-4 py-2 text-[11px] font-medium uppercase tracking-[.1em] text-ink backdrop-blur-sm">
-              Sin royalties mensuales
+              Sin royalties el primer año
             </span>
           </div>
         </Reveal>
@@ -32,7 +32,7 @@ export function PartnerTeaser() {
           </h2>
           <p className="m-0 max-w-[480px] text-[17px] leading-[1.7] text-ink/70">
             Te damos acceso a nuestro modelo de cafetería: recetas, procedimientos, proveedores y formación
-            profesional. Sin porcentajes sobre tu facturación.
+            profesional. Condiciones claras desde el principio.
           </p>
           <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
             {HIGHLIGHTS.map((h) => (

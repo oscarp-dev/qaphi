@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { href: '/#cafe', label: 'Café' },
   { href: '/carta', label: 'Carta', isRoute: true },
   { href: '/#eventos', label: 'Eventos' },
+  { href: '/partner', label: 'Partner', isRoute: true },
   { href: '/#ubicaciones', label: 'Ubicaciones' },
 ]
 
@@ -41,7 +42,7 @@ export function Header() {
             <Logo className="h-6 w-auto sm:h-7" />
           </Link>
 
-          <nav className="hidden md:flex items-center gap-10">
+          <nav className="hidden lg:flex items-center gap-10">
             {NAV_LINKS.map((link) =>
               link.isRoute ? (
                 <Link
@@ -73,7 +74,7 @@ export function Header() {
               aria-expanded={open}
               aria-controls="mobile-nav"
               aria-label={open ? 'Cerrar menú' : 'Abrir menú'}
-              className="md:hidden relative z-[1] flex flex-col justify-center gap-[5px] w-9 h-9 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              className="lg:hidden relative z-[1] flex flex-col justify-center gap-[5px] w-9 h-9 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             >
               <span className={`block h-px w-6 bg-ink transition-transform duration-300 ${open ? 'translate-y-[6px] rotate-45' : ''}`} />
               <span className={`block h-px w-6 bg-ink transition-opacity duration-300 ${open ? 'opacity-0' : 'opacity-100'}`} />
@@ -85,7 +86,7 @@ export function Header() {
 
       <nav
         id="mobile-nav"
-        className={`md:hidden fixed inset-0 z-40 bg-cream flex flex-col items-center justify-center gap-2 transition-opacity duration-300 ${
+        className={`lg:hidden fixed inset-0 z-40 bg-cream flex flex-col items-center justify-center gap-2 transition-opacity duration-300 ${
           open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
       >
